@@ -1,0 +1,6 @@
+node_modules/
+.env
+bot/config.json
+package-lock.json
+*.log
+.DS_Store
